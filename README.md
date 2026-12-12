@@ -54,6 +54,7 @@ Every approved player receives the public features above. Updates are checked ev
 
 - After a CarX update, NeXT is disabled until a compatible release is out. You can keep playing without it in the meantime.
 - If Windows Smart App Control is on, NeXT can't load. Pressing **Play** tells you where to turn it off.
+- If your network blocks NeXT's servers, NeXT can't download. Pressing **Play** tells you; turn on a VPN and press **Play** again.
 - If Windows "Controlled folder access" is on, custom maps can't be saved. NeXT tells you when this happens; allow **CarX Drift Racing Online 2** in it.
 - If CarX crashes, the next **Play** asks whether to send the logs from that session. Nothing is sent unless you choose to.
 - Report bugs and suggestions on [Discord](https://discord.gg/Zrqg7GyrB4).
