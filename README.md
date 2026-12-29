@@ -51,6 +51,8 @@ Features sit in tabs at the top of the menu: **Driving**, **Room**, **Garage** a
 
 Every approved player receives the public features above. Updates are checked every time you press Play; choose **Update** to install.
 
+To fix, reset or remove NeXT, run the same installer again and choose **Repair**, **Reinstall** or **Uninstall**. Reinstall also resets your settings and HUD layout. The installer is in English and Russian.
+
 ## Help
 
 - After a CarX update, NeXT is disabled until a compatible release is out. You can keep playing without it in the meantime.
